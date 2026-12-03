@@ -1,5 +1,5 @@
 {% set name = "openinference-instrumentation-langchain" %}
-{% set version = "0.1.90" %}
+{% set version = "0.1.91" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/openinference_instrumentation_langchain-{{ version }}.tar.gz
-  sha256: 85082fe58d9a761bad9bd012722906501e5f6b3370084b61c8b590f32ce56cdb
+  sha256: 2068e6cf5c8ab3eb1b00859068297af4e8a6b2e93f7d10752ef9ccf5314068f9
 
 build:
   noarch: python
